@@ -1,0 +1,14 @@
+{
+  "input_file": "/home/jedre/projekty/Notatki-Wat/Teoria_Decyzji/TDS_lab/lab1/project/data/exercise.csv",
+  "input_sha256": "80706ce8729207cf21932b40c542fed9849aa294c8254ce71a540c5849efada3",
+  "total_messages": 8,
+  "label_counts": {
+    "ham": 4,
+    "spam": 4
+  },
+  "runtime": {
+    "python_executable": "/usr/bin/python3",
+    "python_version": "3.12.3",
+    "working_directory": "/home/jedre/projekty/Notatki-Wat/Teoria_Decyzji/TDS_lab/lab1/project"
+  }
+}
